@@ -1,0 +1,30 @@
+{
+  "summary": {
+    "total_frames_processed": 43,
+    "total_detections": 4,
+    "unique_tracked_ids": 2,
+    "frames_with_alert": 0,
+    "timeline_events": 0,
+    "max_score_norm": 0.23179759421319468,
+    "pipeline_fps": 3.1859083613672725
+  },
+  "evaluation": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 43,
+    "tn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "accuracy": 0.0,
+    "evaluated_frames": 43
+  },
+  "events": [],
+  "ground_truth_path": "ground_truth_eval.csv",
+  "score_timeline_path": "step7_score_timeline.csv",
+  "config": {
+    "mode": "balanced",
+    "frame_skip": 2,
+    "target_width": 640
+  }
+}
